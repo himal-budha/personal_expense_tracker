@@ -1,0 +1,24 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing cache
+.pytest_cache/
+
+# Editor settings
+.vscode/
+
+# Private environment variables
+.env
+
+# Personal expense data
+data/expenses.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
